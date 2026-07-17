@@ -1,0 +1,6 @@
+# Optional local Qwen voice-cloning dependencies.
+# Install with: python3 -m pip install -r requirements-tts.txt
+-r requirements-core.txt
+qwen-tts==0.1.1
+soundfile==0.14.0
+torch==2.13.0
